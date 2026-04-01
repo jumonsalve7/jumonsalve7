@@ -21,10 +21,10 @@ Open to junior or trainee opportunities where curiosity and dedication matter.
 
 📧 juaco7720@gmail.com
 
-📱 +351 910 819 027
+📱 +57 301 709 9909
 
 
 🛠️Programming Tools and Languages
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,codepen,discord,github,nodejs,react)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,codepen,discord,github,nodejs,react,express,figma,js,mongodb)](https://skillicons.dev)
 
