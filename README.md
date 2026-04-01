@@ -26,5 +26,5 @@ Open to junior or trainee opportunities where curiosity and dedication matter.
 
 🛠️Programming Tools and Languages
 
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,codepen,discord,github,nodejs,react,express,figma,js,mongodb)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,codepen,discord,github,nodejs,react,express,figma,mongodb)](https://skillicons.dev)
 
