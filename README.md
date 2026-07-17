@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-![image alt](https://github.com/jumonsalve7/jumonsalve7/blob/b464bd276744ce7488181f672358e054d8ae4e50/White%20and%20Blue%20Simple%20Gradient%20Business%20Profile%20LinkedIn%20Banner.png)
+![image alt](https://github.com/jumonsalve7/jumonsalve7/blob/main/Banner.png)
 
 About me:
 
