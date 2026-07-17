@@ -4,10 +4,13 @@
 
 About me:
 
-Aspiring Frontend Developer with a fast learning curve and a strong work ethic.
-Passionate about JavaScript, problem solving, and continuous improvement.
-Highly motivated to contribute, learn from real-world projects, and grow as a developer.
-Open to junior or trainee opportunities where curiosity and dedication matter.
+I love creating functional and engaging digital experiences that improve users' lives. Full Stack Developer specializing in React, Node.js, JavaScript, and RESTful APIs. Skilled in building responsive web applications, writing clean and maintainable code, and collaborating in Agile environments to deliver scalable, user-focused solutions. 
+
+I am a Junior Full Stack Developer specializing in JavaScript, React, and Node.js, actively seeking opportunities to grow professionally and contribute to real-world projects.
+ 
+I have a strong foundation in JavaScript (ES6+), including DOM manipulation, OOP, asynchronous programming, and REST API integration. I recently completed hands-on training where I built practical projects using React, Vite, Node.js, Express, and MongoDB.
+ 
+I enjoy building responsive, user-focused web applications and continuously improving my skills in clean code, problem-solving, and scalable application design.
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning Javascript, React JS and Node JS
