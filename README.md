@@ -16,7 +16,7 @@ I enjoy building responsive, user-focused web applications and continuously impr
 - 🌱 I’m currently learning Javascript, React JS and Node JS
 - 👯 I’m looking to collaborate on a great company
 - 🤔 I’m looking for help with develope all my skills
-- 📫 How to reach me: https://www.linkedin.com/in/juan-monsalve19/
+- 📫 How to reach me: https://www.linkedin.com/in/juan-monsalve19/ Portfolio http://jumonsalve7.github.io/Portfolio/
 - 😄 Pronouns: Juanpa
 - ⚡ Fun fact: Self-learning
 
