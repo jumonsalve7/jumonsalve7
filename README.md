@@ -6,13 +6,13 @@ About me:
 
 I love creating functional and engaging digital experiences that improve users' lives. Full Stack Developer specializing in React, Node.js, JavaScript, and RESTful APIs. Skilled in building responsive web applications, writing clean and maintainable code, and collaborating in Agile environments to deliver scalable, user-focused solutions. 
 
-I am a Junior Full Stack Developer specializing in JavaScript, React, and Node.js, actively seeking opportunities to grow professionally and contribute to real-world projects.
+I am a Full Stack Developer specializing in JavaScript, React, and Node.js, actively seeking opportunities to grow professionally and contribute to real-world projects.
  
 I have a strong foundation in JavaScript (ES6+), including DOM manipulation, OOP, asynchronous programming, and REST API integration. I recently completed hands-on training where I built practical projects using React, Vite, Node.js, Express, and MongoDB.
  
 I enjoy building responsive, user-focused web applications and continuously improving my skills in clean code, problem-solving, and scalable application design.
 
-- 🔭 I’m currently working on ...
+- 🔭 I’m currently working on personal projects
 - 🌱 I’m currently learning Javascript, React JS and Node JS
 - 👯 I’m looking to collaborate on a great company
 - 🤔 I’m looking for help with develope all my skills
@@ -24,7 +24,7 @@ I enjoy building responsive, user-focused web applications and continuously impr
 
 📧 juaco7720@gmail.com
 
-📱 +57 301 709 9909
+📱 +57 3004672700
 
 
 🛠️Programming Tools and Languages
